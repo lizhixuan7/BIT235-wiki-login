@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<!-- Zhixuan Li | S1580666 |  -->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wiki administrator welcome</title>
+    <link rel="stylesheet" th:href="@{/css/wiki.css}">
+</head>
+<body>
+<main class="card">
+    <p class="section-label">Wiki administration</p>
+    <h1>Welcome, <span th:text="${username}">administrator</span>.</h1>
+    <p>You are signed in to the Wiki as the administrator.</p>
+    <form th:action="@{/logout}" method="post">
+        <button type="submit">Sign out</button>
+    </form>
+</main>
+</body>
+</html>

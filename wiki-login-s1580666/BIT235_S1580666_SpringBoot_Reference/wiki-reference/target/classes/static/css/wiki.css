@@ -1,0 +1,91 @@
+/* Zhixuan Li | S1580666 |  */
+:root {
+    background: #eaf0ee;
+    color: #202f2c;
+    font: 16px/1.5 system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px;
+    display: grid;
+    place-items: center;
+}
+
+.card {
+    width: min(100%, 424px);
+    padding: clamp(22px, 6vw, 40px);
+    background: #fff;
+    border: 1px solid #cfddd7;
+    border-top: 5px solid #245e52;
+    border-radius: 12px;
+    box-shadow: 0 12px 32px #22352a12;
+}
+
+.card-error {
+    border-top-color: #963e31;
+}
+
+.section-label {
+    margin: 0 0 5px;
+    color: #3a5e55;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+h1 {
+    margin: 0 0 20px;
+    font-size: clamp(1.6rem, 5vw, 2.1rem);
+    line-height: 1.2;
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+label {
+    display: block;
+    margin: 0 0 5px;
+    font-weight: 600;
+}
+
+input {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    margin: 0 0 16px;
+    padding: 8px 12px;
+    border: 1px solid #78968b;
+    border-radius: 7px;
+    color: inherit;
+    font: inherit;
+}
+
+button, .action {
+    display: block;
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #245e52;
+    border-radius: 7px;
+    background: #245e52;
+    color: white;
+    font: inherit;
+    font-weight: 650;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+button:hover, .action:hover {
+    background: #18483e;
+}
+
+:focus-visible {
+    outline: 3px solid #216eaf;
+    outline-offset: 3px;
+}

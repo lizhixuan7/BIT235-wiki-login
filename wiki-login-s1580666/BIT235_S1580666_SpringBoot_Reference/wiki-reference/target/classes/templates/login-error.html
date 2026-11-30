@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- Zhixuan Li | S1580666 | -->
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wiki sign-in error</title>
+    <link rel="stylesheet" th:href="@{/css/wiki.css}">
+</head>
+<body>
+<main class="card card-error">
+    <p class="section-label">Wiki administration</p>
+    <h1>Sign-in failed</h1>
+    <p role="alert" th:text="${message}">The username or password is incorrect.</p>
+    <a class="action" th:href="@{/}">Try again</a>
+</main>
+</body>
+</html>
